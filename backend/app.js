@@ -17,7 +17,7 @@ app.use(cookieParser());
 const _dirname = path.resolve();
 
 app.use(cors({
-    origin: "https://myproject-resume.onrender.com/",
+    origin: process.env.FRONTEND_URL || "http://localhost:5173",
     credentials: true
 }))
 

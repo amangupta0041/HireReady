@@ -16,7 +16,7 @@ const HomePage = () => {
   const logoutHandler = async () => {
     try {
       const res = await axios.get(
-        "https://myproject-resume.onrender.com/api/v1/logout",
+        "/api/v1/logout",
         { withCredentials: true }
       );
       if (res.status === 200) {

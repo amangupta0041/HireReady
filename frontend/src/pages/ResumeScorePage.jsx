@@ -39,7 +39,7 @@ const ResumeScorePage = () => {
     e.preventDefault();
     setGettingRes(true);
     try {
-      const url = "https://myproject-resume.onrender.com/api/v1/analyze-resume"
+      const url = "/api/v1/analyze-resume"
       const payload = { resumeText: resumeText, jobDescription: jobDescription }
       const response = await axios.post(url, payload, {
         headers: {

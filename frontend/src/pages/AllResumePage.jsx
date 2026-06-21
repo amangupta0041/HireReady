@@ -9,7 +9,7 @@ const AllResumePage = () => {
   useEffect(() => {
     const getAllResumeResponse = async () => {
       try {
-        const url = "https://myproject-resume.onrender.com/api/v1/getall-resume";
+        const url = "/api/v1/getall-resume";
         const response = await axios.get(url, {
           withCredentials: true,
         })
