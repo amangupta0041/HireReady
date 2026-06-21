@@ -1,16 +1,35 @@
-# React + Vite
+# HireReady — Frontend
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+The frontend for HireReady, built with **React 19**, **Vite 7**, and **TailwindCSS 4**.
 
-Currently, two official plugins are available:
+## Tech Stack
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+- **React 19** + **Vite 7** — Fast development and production builds
+- **TailwindCSS 4** — Utility-first styling via `@tailwindcss/vite`
+- **Redux Toolkit** — Global state management
+- **React Router v7** — Client-side routing with protected routes
+- **Framer Motion** — Page transitions and micro-animations
+- **PDF.js** — Extract text from uploaded PDF resumes
+- **Axios** — API communication with the backend
+- **Lucide React** — Modern icon set
 
-## React Compiler
+## Scripts
 
-The React Compiler is not enabled on this template. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+```bash
+npm run dev      # Start Vite dev server on http://localhost:5173
+npm run build    # Create production build in /dist
+npm run preview  # Preview the production build locally
+npm run lint     # Run ESLint checks
+```
 
-## Expanding the ESLint configuration
+## Pages
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+| Route | Page | Auth Required |
+|-------|------|:---:|
+| `/` | Landing Page | ❌ |
+| `/auth` | Login / Register | ❌ |
+| `/verifyemail` | Email OTP Verification | ❌ |
+| `/home` | Dashboard | ✅ |
+| `/home/checkresumescore` | Resume Analysis Tool | ✅ |
+| `/home/allresume` | Past Analyses | ✅ |
+| `/home/tranding-jobs` | Trending Jobs | ✅ |
