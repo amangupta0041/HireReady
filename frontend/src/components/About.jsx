@@ -40,7 +40,7 @@ const About = () => {
                 <div className="text-center mb-16">
                     <span className="text-blue-600 font-bold uppercase tracking-widest text-sm">Our Methodology</span>
                     <h1 className="mt-3 text-5xl font-extrabold tracking-tight text-slate-900">
-                        Apex <span className="text-blue-600">Resume</span> Works
+                        Hire<span className="text-blue-600">Ready</span> Works
                     </h1>
                     <p className="mt-4 text-xl text-slate-600 max-w-2xl mx-auto">
                         We streamline the resume optimization process to maximize your interview chances.

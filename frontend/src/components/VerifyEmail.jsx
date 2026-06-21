@@ -42,10 +42,10 @@ const VerifyEmail = () => {
   return (
     <div className="flex justify-center items-center min-h-screen bg-gray-200 p-4">
       <div className='w-full max-w-md bg-white backdrop-blur-lg shadow-xl rounded-3xl p-8 text-center text-black'>
-        <h1 className='text-blue-600 text-3xl font-bold'>apexResume</h1>
+        <h1 className='text-blue-600 text-3xl font-bold'>HireReady</h1>
         <h1 className="text-2xl mt-10 font-semibold mb-2 text-gray-800">Verify Your Email address</h1>
         <p className="text-gray-600 text-sm font-medium mt-5 mb-6">
-          In order to start using your Apexresume accunt you need to conform your email address.
+          In order to start using your HireReady account you need to verify your email address.
         </p>
         <form onSubmit={handleSubmit}>
           <div className="flex justify-center space-x-4 mb-6">

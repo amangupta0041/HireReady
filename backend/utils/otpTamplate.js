@@ -3,7 +3,7 @@ const otpTamplate = (otp) => {
   background-color: white; padding: 1.5rem; border-radius: 0.5rem; 
   box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1); text-align: center;">
   <h2 style="font-size: 1.5rem; font-weight: bold; 
-  color: #2d3748;">Email Verification by apexresume</h2>
+  color: #2d3748;">Email Verification by HireReady</h2>
   <p style="color: #4a5568; margin-top: 0.5rem;">Use the OTP below to verify your email:</p>
   <div style="margin-top: 1rem; font-size: 1.875rem; font-family: monospace; 
   font-weight: bold; color: #2563eb; letter-spacing: 0.1em;">${otp}</div>

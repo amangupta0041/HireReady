@@ -5,7 +5,7 @@ const sendOtp = async (code,email) => {
         const msg = otpTamplate(code);
         await sendEmail({
             email,
-            sub: 'verification email from apexresume',
+            sub: 'verification email from HireReady',
             message: msg
         })
         return {sucess: true, message: "verification code send sucessful"};

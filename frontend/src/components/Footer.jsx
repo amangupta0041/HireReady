@@ -11,7 +11,7 @@ const ModernFooter = () => {
               <div className="bg-blue-600 p-2 rounded-lg">
                 <FileText className="text-white" size={24} />
               </div>
-              <span className="text-2xl font-bold tracking-tight">Apex <span className="text-blue-400">Resume</span></span>
+              <span className="text-2xl font-bold tracking-tight">Hire<span className="text-blue-400">Ready</span></span>
             </div>
             <p className="text-slate-400 max-w-sm">
               The AI-powered tool dedicated to optimizing your resume and securing your next interview. Totally Free.
@@ -45,13 +45,13 @@ const ModernFooter = () => {
           <div className="col-span-2 md:col-span-1">
             <h5 className="font-bold text-slate-200 mb-4">Connect</h5>
             <div className="flex space-x-4">
-              <a href="https://www.linkedin.com/in/ramiz-raja-mondal-895074302/" aria-label="LinkedIn" className="text-slate-400 hover:text-blue-400 transition">
+              <a href="https://www.linkedin.com/in/aman-kumar-g-6440a3272/" aria-label="LinkedIn" className="text-slate-400 hover:text-blue-400 transition">
                 <Linkedin size={24} />
               </a>
-              <a href="https://ramizrajamondal.github.io/ramiz-portfolio/" aria-label="Twitter" className="text-slate-400 hover:text-blue-400 transition">
+              <a href="https://github.com/amangupta0041/Portfolio" aria-label="Portfolio" className="text-slate-400 hover:text-blue-400 transition">
                 <UserPen size={24} />
               </a>
-              <a href="https://github.com/ramizrajamondal" aria-label="GitHub" className="text-slate-400 hover:text-blue-400 transition">
+              <a href="https://github.com/amangupta0041" aria-label="GitHub" className="text-slate-400 hover:text-blue-400 transition">
                 <Github size={24} />
               </a>
             </div>
@@ -61,7 +61,7 @@ const ModernFooter = () => {
         {/* Copyright and Legal */}
         <div className="mt-16 text-center text-xs text-slate-500 pt-6 border-t border-slate-800">
             <div>
-              &copy; {new Date().getFullYear()} ResumeAI. All rights reserved. 
+              &copy; {new Date().getFullYear()} HireReady. All rights reserved. 
             </div> 
             <div className='pt-2'>
               <p className='ml-2 hover:text-blue-400'>Privacy Policy</p>

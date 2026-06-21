@@ -38,7 +38,7 @@ const HomePage = () => {
       >
         <div className="p-6 flex justify-between items-center">
           <h1 className="text-xl font-bold">
-            Apex<span className="text-blue-600">Resume</span>
+            Hire<span className="text-blue-600">Ready</span>
           </h1>
           <button className="md:hidden" onClick={() => setSidebarOpen(false)}>
             <FaTimes />

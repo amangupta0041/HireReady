@@ -1,4 +1,4 @@
 const dbName = {
-    database: "apexresume"
+    database: "hireready"
 }
 export default dbName;

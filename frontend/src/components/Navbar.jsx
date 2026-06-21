@@ -13,7 +13,7 @@ const Navbar = () => {
                     <div className="bg-blue-600 p-2 rounded-lg">
                         <FileText className="text-white" size={24} />
                     </div>
-                    <span className="text-xl font-bold tracking-tight">Apex <span className="text-blue-600">Resume</span></span>
+                    <span className="text-xl font-bold tracking-tight">Hire<span className="text-blue-600">Ready</span></span>
                 </div>
                 <div className="hidden md:flex gap-8 font-medium text-slate-600">
                     <a href="#features" className="hover:text-blue-600 transition">Features</a>
